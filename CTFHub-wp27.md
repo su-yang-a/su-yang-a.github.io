@@ -129,6 +129,6 @@ About 页直接告诉你 flag 在 /flag，而 Upload 页允许上传 XML，并�
 
 ### flag
 
-ctfhub{29caf3f9a499790f86e07e22}（flag会变更）
+ctfhub{29caf3f9a499790f86e07e22}
 
 ### 总结&反思
