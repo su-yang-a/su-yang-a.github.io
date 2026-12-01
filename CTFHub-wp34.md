@@ -2,9 +2,9 @@
 layout: null
 ---
 
-### 题目名称：Login
+### 题目名称：easy_search
 
-题目来源：CTFHub
+题目来源：CTFHub（原题：2020-BDJCTF-Web-easy_search）
 
 题目类别：Web
 
