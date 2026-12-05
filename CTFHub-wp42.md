@@ -2,6 +2,8 @@
 layout: null
 ---
 
+{% raw %}
+
 ### 题目名称：shrine
 
 题目来源：CTFHub（原题：2018-TokyoWesterns-Web-shrine）
@@ -98,3 +100,4 @@ safe_jinja 做了两件事：删掉左右括号，以及在开头插入 {% set c
 ctfhub{bef564dcfb3f8eb427746a9e}
 
 ### 总结&反思
+{% endraw %}
